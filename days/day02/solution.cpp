@@ -66,6 +66,5 @@ long long part2(const string& input) {
 
     // return sum;
 
-    // input length - 1 cuz my vscode adds a new line at the end of the input file
-    return (input.length() - 1) * 6 - 1;
+    return input.length() * 6 - 1;
 }
