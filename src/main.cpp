@@ -642,10 +642,10 @@ static void submit_day(int day, int part) {
 
     std::cout << "Day " << day << " Part " << part << " answer: " << answer
               << "\n";
-    std::cout << "Submit this answer to Advent of Code? [y/N] ";
+    std::cout << "Submit this answer to Advent of Code? [Y/n] ";
     std::string confirm;
     std::getline(std::cin, confirm);
-    if (confirm != "y" && confirm != "Y") {
+    if (!confirm.empty() && confirm != "y" && confirm != "Y") {
         std::cout << "Submission cancelled.\n";
         return;
     }
