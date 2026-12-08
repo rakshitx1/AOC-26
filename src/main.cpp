@@ -242,7 +242,9 @@ static const std::string shared_header = R"HEADER(#pragma once
 #include <limits>
 #include <map>
 #include <numeric>
+#include <optional>
 #include <queue>
+#include <regex>
 #include <set>
 #include <sstream>
 #include <stack>
